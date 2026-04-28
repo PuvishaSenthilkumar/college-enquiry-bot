@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1">
+
+<!-- Greeting -->
+<category>
+    <pattern>HELLO</pattern>
+    <template>Hello! Welcome to ABC College Enquiry Bot. How can I help you?</template>
+</category>
+
+<!-- Courses -->
+<category>
+    <pattern>COURSES</pattern>
+    <template>We offer B.E, B.Tech, MBA, MCA, and Diploma courses.</template>
+</category>
+
+<!-- Fees -->
+<category>
+    <pattern>FEES</pattern>
+    <template>The average fees ranges from 50,000 to 1,50,000 per year depending on the course.</template>
+</category>
+
+<!-- Departments -->
+<category>
+    <pattern>DEPARTMENTS</pattern>
+    <template>Departments include CSE, ECE, EEE, Mechanical, Civil, and IT.</template>
+</category>
+
+<!-- Admission -->
+<category>
+    <pattern>ADMISSION</pattern>
+    <template>Admissions are based on entrance exams and merit. Visit our office for details.</template>
+</category>
+
+<!-- Hostel -->
+<category>
+    <pattern>HOSTEL</pattern>
+    <template>Yes, hostel facilities are available for both boys and girls.</template>
+</category>
+
+<!-- Placement -->
+<category>
+    <pattern>PLACEMENT</pattern>
+    <template>We provide placement training and top companies visit every year.</template>
+</category>
+
+<!-- Location -->
+<category>
+    <pattern>LOCATION</pattern>
+    <template>Our college is located in Chennai, Tamil Nadu.</template>
+</category>
+
+<!-- Default -->
+<category>
+    <pattern>*</pattern>
+    <template>Sorry, I didn't understand. Please ask about courses, fees, or admission.</template>
+</category>
+
+</aiml>
